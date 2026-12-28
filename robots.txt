@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://tugasin-nu.vercel.app/sitemap.xml
