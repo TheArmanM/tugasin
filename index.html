@@ -342,6 +342,22 @@
         "@type": "Answer",
         "text": "Aman. Identitas dan detail tugasmu hanya digunakan untuk keperluan pengerjaan dan tidak dibagikan ke pihak lain."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Apakah bisa joki tugas deadline hari ini di Purwokerto?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bisa dicoba. TUGASIN buka 24 jam dan estimasi pengerjaannya fleksibel mengikuti deadline, termasuk untuk kebutuhan bantu tugas kuliah yang mendesak di area Purwokerto dan sekitarnya. Chat admin dulu untuk memastikan slot pengerjaannya."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Layanan apa saja yang bisa dibantu TUGASIN?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mulai dari jasa skripsi, makalah, dan esai, olah data SPSS, Python, Excel, dan akuntansi, jasa coding web dan mobile, sampai paket kampus seperti sempro, semhas, dan mini project. Pilih layanan di halaman ini, isi form order, lalu lanjut ke WhatsApp admin."
+      }
     }
   ]
 }
@@ -418,7 +434,7 @@
       <div class="sec-head">
         <span class="kicker">Menu Layanan</span>
         <h2>Apa pun tugasnya, ada yang bisa bantu</h2>
-        <p>Empat menu layanan TUGASIN. Klik “Pilih layanan ini” untuk langsung mengisi form order, atau chat admin untuk tanya-tanya dulu.</p>
+        <p>Butuh joki tugas di Purwokerto atau sekadar bantu tugas kuliah yang deadline-nya mepet? TUGASIN adalah jasa pengerjaan tugas untuk area Purwokerto dan sekitarnya, buka 24 jam dengan estimasi fleksibel sesuai deadline. Klik “Pilih layanan ini” untuk langsung mengisi form order, atau chat admin untuk tanya-tanya dulu.</p>
       </div>
       <div class="cards" id="serviceCards"></div>
     </div>
@@ -618,16 +634,16 @@
 
   var SERVICES = [
     {name:"Tugas Akhir & Akademik", cat:"akademik", icon:"book",
-     desc:"Skripsi, makalah, dan esai dibantu susun dengan rapi, dari kerangka, isi, sampai daftar pustaka.",
+     desc:"Jasa skripsi, makalah, dan esai di Purwokerto. Tugas akhir dan tugas akademik dibantu susun dengan rapi, dari kerangka, isi, sampai daftar pustaka.",
      tags:["Skripsi","Makalah","Esai"]},
     {name:"Olah Data", cat:"data", icon:"chart",
-     desc:"Pengolahan dan analisis data untuk tugas maupun penelitian, dengan output yang siap masuk laporan.",
+     desc:"Jasa olah data SPSS, Python, Excel, dan akuntansi di Purwokerto. Pengolahan dan analisis data untuk tugas maupun penelitian, dengan output yang siap masuk laporan.",
      tags:["SPSS","Python","Excel","Akuntansi"]},
     {name:"Jasa Coding & Sistem", cat:"sistem", icon:"code",
-     desc:"Pembuatan dan perbaikan sistem berbasis web maupun mobile, lengkap dengan flowchart alurnya.",
+     desc:"Jasa coding dan pembuatan sistem di Purwokerto, berbasis web maupun mobile, lengkap dengan flowchart alurnya. Cocok buat tugas pemrograman dan mini project.",
      tags:["Web","Mobile","Flowchart"]},
     {name:"Paket Kampus", cat:"kampus", icon:"slides",
-     desc:"Paket pendampingan kebutuhan kampus, persiapan seminar proposal, seminar hasil, dan mini project.",
+     desc:"Paket kampus di Purwokerto untuk persiapan sempro, semhas, dan mini project, dibantu sampai bahan presentasimu siap.",
      tags:["Sempro","Semhas","Mini Project"]}
   ];
 
@@ -683,7 +699,9 @@
      "Ada. Jika hasil belum sesuai brief awal yang disepakati, kamu bisa meminta revisi. Perubahan brief besar di tengah jalan mungkin dikenakan biaya tambahan, akan selalu dikonfirmasi dulu."],
     ["Apakah data saya aman?",
      "Aman. Identitas dan detail tugasmu hanya digunakan untuk keperluan pengerjaan dan tidak dibagikan ke pihak lain."]
-  ];
+      ["Apakah bisa joki tugas deadline hari ini di Purwokerto?", "Bisa dicoba. TUGASIN buka 24 jam dan estimasi pengerjaannya fleksibel mengikuti deadline, termasuk untuk kebutuhan bantu tugas kuliah yang mendesak di area Purwokerto dan sekitarnya. Chat admin dulu untuk memastikan slot pengerjaannya."],
+    ["Layanan apa saja yang bisa dibantu TUGASIN?", "Mulai dari jasa skripsi, makalah, dan esai, olah data SPSS, Python, Excel, dan akuntansi, jasa coding web dan mobile, sampai paket kampus seperti sempro, semhas, dan mini project. Pilih layanan di halaman ini, isi form order, lalu lanjut ke WhatsApp admin."],
+];
   var faqList = document.getElementById("faqList");
   FAQS.forEach(function(pair, i){
     var item = document.createElement("div");
