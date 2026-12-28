@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jasatugasin.vercel.app/sitemap.xml
+Sitemap: https://tugasinpurwokerto.my.id/sitemap.xml
