@@ -45,7 +45,7 @@
   a{color:inherit}
   button,input,select,textarea{font:inherit}
   button{cursor:pointer}
-  img{max-width:100%}
+  img{max-width:100%; height:auto}
   .wrap{width:min(1160px,100% - 40px); margin-inline:auto}
 
   /* ---------- Nav ---------- */
@@ -120,7 +120,7 @@
     border-radius:230px 230px 28px 28px; padding:22px 22px 14px;
     box-shadow:var(--shadow);
   }
-  .arch img{width:100%; display:block; border-radius:190px 190px 18px 18px; padding:6px; background:var(--cream-2)}
+  .arch img{width:100%; height:auto; aspect-ratio:1/1; object-fit:contain; box-sizing:border-box; display:block; border-radius:190px 190px 18px 18px; padding:6px; background:var(--cream-2)}
   .float-chip{
     position:absolute; display:flex; align-items:center; gap:9px;
     background:var(--paper); border:1.5px solid var(--line); border-radius:16px;
@@ -189,7 +189,7 @@
   .why-visual .ring{
     border:2px dashed var(--tan); border-radius:36px; padding:16px; background:var(--cream-2);
   }
-  .why-visual img{width:100%; display:block; border-radius:24px}
+  .why-visual img{width:100%; height:auto; aspect-ratio:1/1; object-fit:contain; display:block; border-radius:24px}
   .why-list{display:grid; gap:14px; margin-top:26px}
   .why-item{display:flex; gap:15px; background:var(--paper); border:1.5px solid var(--line); border-radius:18px; padding:18px 20px}
   .why-item .check{flex:none; width:34px; height:34px; border-radius:50%; background:var(--gold); display:grid; place-items:center; margin-top:2px}
