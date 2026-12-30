@@ -174,6 +174,7 @@ export default function Home() {
             <div>
               <span className="badge"><span className="star">★</span> #1 Jasa Terpercaya · Berbasis di Purwokerto</span>
               <h1>Tugas numpuk?<br /><span className="hl">Tugasin</span> aja.</h1>
+              <p className="hero-sub">Jasa tugas dan joki tugas di Purwokerto, buka 24 jam.</p>
               <p className="sub">TUGASIN berbasis di <strong>Purwokerto</strong> dan melayani area <strong>Purwokerto &amp; sekitarnya</strong>. Tugas akhir &amp; akademik, olah data, coding &amp; sistem, sampai paket kampus, dibantu tim profesional dengan harga terjangkau dan pengerjaan cepat. Kamu cukup kirim brief-nya, sisanya biar kami yang urus.</p>
               <div className="hero-cta">
                 <a className="btn wa" href="https://wa.me/62895622362595?text=Halo%20Admin%20TUGASIN!%20Saya%20mau%20order%20jasa%20tugas." target="_blank" rel="noopener">Chat Admin &amp; Order

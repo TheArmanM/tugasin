@@ -262,3 +262,32 @@
     .float-chip{padding:8px 12px; font-size:.8rem}
     .brand small{display:none}
   }
+
+/* Penyegaran tampilan */
+.hero{background:radial-gradient(720px 420px at 85% 10%,#f3e2c2 0,transparent 60%),radial-gradient(560px 380px at 8% 90%,#efdcbd 0,transparent 55%),linear-gradient(180deg,#fbf4e6,var(--cream))}
+.hero-sub{font-family:"Baloo 2";font-weight:700;color:var(--brown-2);font-size:1.12rem;margin:2px 0 0}
+.kicker{background:var(--gold-soft);border:1px solid var(--tan);padding:6px 14px;border-radius:999px}
+.card{position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0 0 auto;height:6px;background:linear-gradient(90deg,var(--gold),var(--tan))}
+.card:nth-child(2)::before{background:linear-gradient(90deg,#a9743f,#d9b98a)}
+.card:nth-child(3)::before{background:linear-gradient(90deg,#8a5a33,#c99b63)}
+.card:nth-child(4)::before{background:linear-gradient(90deg,#b5502e,#e0a878)}
+.card .icon{width:62px;height:62px;border-radius:50%;border:2px dashed var(--gold)}
+.card .pick{background:var(--cream);border:1.5px solid var(--tan);border-radius:999px;padding:10px 18px}
+.card .pick:hover{background:var(--gold-soft);color:var(--brown)}
+.steps{position:relative}
+@media(min-width:961px){.steps::before{content:"";position:absolute;top:49px;left:12%;right:12%;border-top:2.5px dashed var(--tan)}}
+.step{z-index:1}
+.step .num{box-shadow:0 6px 14px rgba(176,138,74,.45)}
+.why-visual .ring{transform:rotate(-2deg);box-shadow:var(--shadow)}
+.why-item{transition:transform .18s ease,box-shadow .18s ease}
+.why-item:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.order-sec{background:radial-gradient(700px 400px at 90% 0,rgba(176,138,74,.35),transparent 60%),var(--brown)}
+.msg-preview{background:#e9f5e4;border:1.5px solid #bcd8ae;border-radius:18px 18px 18px 4px}
+.summary-rows div{border-bottom-style:dotted}
+@media(min-width:961px){.faq{max-width:1060px;grid-template-columns:1fr 1fr;align-items:start}}
+.faq-item.open{border-color:var(--gold);box-shadow:0 10px 24px rgba(74,44,23,.1)}
+.cta{background:radial-gradient(420px 220px at 50% -40px,#fff3d9,transparent 70%),var(--gold-soft)}
+.cta::before,.cta::after{content:"✦";position:absolute;color:var(--gold);opacity:.6}
+.cta::before{font-size:2rem;top:18px;left:26px}
+.cta::after{font-size:1.4rem;bottom:18px;right:30px}
