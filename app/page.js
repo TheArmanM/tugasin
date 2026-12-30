@@ -279,9 +279,8 @@ export default function Home() {
         <section className="order-sec" id="order">
           <div className="wrap">
             <div className="sec-head">
-              <span className="kicker">Form Order</span>
               <h2>Ceritakan tugasmu, kami siapkan pesannya</h2>
-              <p>Isi form di bawah, ringkasan dan pesan order tersusun otomatis, lalu kirim langsung ke WhatsApp admin atau salin pesannya. Sedang buka, buka 24 jam, estimasi fleksibel sesuai deadline.</p>
+              <p>Isi formnya, pesan WhatsApp tersusun otomatis.</p>
             </div>
             <div className="order-grid">
               <form className="panel" id="orderForm" autoComplete="off">
@@ -336,9 +335,6 @@ export default function Home() {
                   <div><dt>Deadline</dt><dd>{deadlineTxt}</dd></div>
                   <div><dt>Sisa waktu</dt><dd>{sisaTxt}</dd></div>
                   <div><dt>Tingkat urgensi</dt><dd><span className={"urgency " + urgClass}>{urg}</span></dd></div>
-                  <div><dt>Estimasi</dt><dd>Fleksibel / Sesuai Deadline</dd></div>
-                  <div><dt>Status</dt><dd>Sedang buka · Buka 24 jam</dd></div>
-                  <div><dt>Admin WhatsApp</dt><dd>+62 895-6223-62595</dd></div>
                 </dl>
                 <div className="msg-preview" aria-live="polite">{msg}</div>
                 <div className="order-actions">
@@ -351,7 +347,7 @@ export default function Home() {
                     Salin Pesan Order
                   </button>
                 </div>
-                <p className="note">Tombol WhatsApp membuka chat admin +62 895-6223-62595 dengan pesan order yang sudah terisi otomatis.</p>
+                <p className="note">Harga dikonfirmasi admin dulu sebelum pembayaran, tanya-tanya gratis.</p>
               </div>
             </div>
           </div>
